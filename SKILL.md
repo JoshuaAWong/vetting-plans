@@ -2,7 +2,7 @@
 name: vetting-plans
 description: 所有工作任务开始前默认使用，包括直接修 bug、开发、方案评估、技术选型、查询分析、文档编辑、资源整理与操作执行，不以写 plan 或用户点名为前提。先轻量评估，再按任务类型和风险加载详细规则；信息充分且已获授权即继续，不增加固定审批。Use before any work task or when reviewing plans.
 metadata:
-  version: 2.12.1
+  version: 2.13.0
 ---
 
 # 方案把关
